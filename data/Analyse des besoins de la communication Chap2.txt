@@ -1,0 +1,392 @@
+E M S I
+Analyse des besoins 
+de la communication
+Cours Complet & Professionnel
+« La communication n'est pas
+un soft skill.
+C'est l'infrastructure invisible
+de l'ingénierie. »
+Parties Prenantes RACI & Canaux KPIs
+Gestion du Changement Outils Agiles
+Plan du Cours
+Vue d'ensemble structurée
+01
+Introduction & Enjeux
+Définition, complexité, et impacts des bugs de communication
+02
+Cartographie des Parties Prenantes
+Topologie réseau, Matrice Johnson & Scholes, Registre
+03
+Contextes & Types d'Information
+Écosystèmes interne/externe, protocoles technique vs relationnel
+04
+Diagnostic & Résolution
+Les 3 fléaux, console de troubleshooting, correctifs
+05
+Outils & Protocoles de Routage
+Tool Stack Matrix, RACI, canaux et SLA
+06
+Méthodologie en 4 Phases
+Identifier, Analyser, Cartographier, Mesurer
+07
+Engagement des Parties Prenantes
+4 phases du cycle d'engagement, gestion des changements
+08
+KPIs & Synthèse Finale
+Télémétrie, écosystème intégré, recommandations exécutives
+01 Introduction & Enjeux
+Pourquoi la communication est l'infrastructure invisible de l'ingénierie
+Définition & Importance
+La communication en ingénierie — au-delà du soft skill
+Définition
+L'ingénierie de la communication est l'ensemble des processus, 
+méthodes et outils permettant de structurer, router et maîtriser 
+l'information dans les projets techniques complexes.
+Transmettre des infos techniques précises
+Coordonner équipes multidisciplinaires
+Gérer les attentes des parties prenantes
+Documenter décisions & assurer la traçabilité
+56%
+des projets échouent par
+mauvaise communication
+3x
+plus de retravaux lorsque
+les specs sont ambiguës
+10-15%
+du temps doit être alloué
+à l'ingénierie des comms
+« Dans ce contexte, une information mal routée est une défaillance d'ingénierie. 
+»
+L'Enjeu : Complexité Structurelle vs Clarté Opérationnelle
+LES INTRANTS DU SYSTÈME
+Complexité Technique
+Terminologie experte et tolérance zéro à l'erreur.
+Multidisciplinarité
+Équipes fragmentées avec des niveaux d'expertise asymétriques.
+Réglementation
+Exigences strictes de documentation et traçabilité.
+IMPACT
+IMPACT D'UN BUG DE COMMUNICATION
+Coûts exponentiels des retravaux
+Chaque correction tardive coûte 10x plus qu'en amont.
+Failles de sécurité critiques
+Une spec ambiguë peut engendrer un risque opérationnel majeur.
+Désynchronisation des jalons
+Effet domino sur toutes les dépendances du projet.
+02 Cartographie des Parties Prenantes
+Identifier, analyser et positionner chaque acteur du projet
+Topologie du Réseau : Cartographie des Parties Prenantes
+Ingénieurs & Experts : Producteurs de la donnée technique brute.
+Gestionnaires de Projet : Routeurs d'information (KPIs, plannings).
+Direction : Consommateurs de synthèses et analyses.
+Support Administratif : Garants de la conformité.
+Clients / Utilisateurs : Orientés bénéfices et avancement.
+Fournisseurs & Sous-traitants : Nécessitent des protocoles stricts.
+Autorités Réglementaires : Exigent la conformité documentée.
+Noyau
+Interne
+Orbite
+Intermédiaire
+Périphérie
+Externe
+Matrice de Johnson & Scholes : Algorithme de Priorisation
+↑  Pouvoir / Influence
+Intérêt →
+B MAINTENIR SATISFAITS
+Risques Latents
+Peuvent bloquer le projet.
+Informer sans noyer sous les détails techniques.
+A GÉRER DE PRÈS
+Acteurs Clés (Décideurs)
+Allocation de ressources et
+validation des périmètres.
+D EFFORT MINIMAL
+Orbite Lointaine
+Veille passive, communication
+générale standardisée.
+C TENIR INFORMÉS
+Experts Consultatifs
+Solliciter leur expertise
+ponctuelle.
+Le Registre des Parties Prenantes : L'Outil Central du Chef 
+de Projet
+Nom / Entité Rôle Groupe Niveau
+Pouvoir
+Niveau
+Intérêt
+Attentes Principales Actions Envisagées
+Direction / Sponsor Décideur clé Groupe A Élevé Élevé ROI, jalons stratégiques Réunions mensuelles, reporting KPIs
+Chef de Projet Contrôleur central Groupe A Élevé Élevé Coordination, livrables Stand-ups quotidiens, Jira
+Ingénieurs Producteurs 
+techniques
+Groupe A/C Moyen Élevé Specs précises, ADR Wiki Confluence, revues techniques
+Clients finaux Utilisateurs Groupe C Faible Élevé Bénéfices, avancement Rapports d'avancement filtrés
+Fournisseurs Sous-traitants Groupe B/D Moyen Faible Contrats, specs Protocoles QA formels
+Autorités réglementaires Conformité Groupe B Élevé Faible Documentation, audits Rapports de conformité périodiques
+⚠ Ce registre doit évoluer en permanence : de nouvelles parties prenantes apparaîtront et d'autres changeront de catégorie.
+03 Contextes & Types d'Information
+Les deux écosystèmes et le spectre technique vs relationnel
+Dualité des Contextes : Paramétrage Interne vs Externe
+⚙
+L'Écosystème Interne
+Objectif :
+Cohésion, agilité, résolution immédiate.
+Mécanismes :
+Stand-ups quotidiens, Wiki Confluence, Architecture Decision Records (ADR).
+Tolérance :
+Itérative. Focus sur le partage brut des connaissances.
+📋
+L'Écosystème Externe
+Objectif :
+Gestion des attentes, confidentialité, traçabilité juridique.
+Mécanismes :
+Rapports filtrés, cahiers des charges formels, protocoles QA.
+Tolérance :
+Nulle. Validation formelle des jalons obligatoire.
+VS
+Spectre de l'Information : Technique vs Relationnel
+Protocole Technique (La Rigueur)
+Caractéristiques :
+Précise, non ambiguë, vérifiable, conforme aux normes.
+Formats :
+Cahiers des charges, spécifications techniques, manuels, plans de test.
+Canaux :
+Dépôt documentaire (Confluence), emails formels, revues techniques.
+Goulot :
+Terminologie inconsistante entre disciplines.
+Protocole Non-Technique (L'Engagement)
+Caractéristiques :
+Empathique, orientée stratégie, focalisée sur les bénéfices.
+Formats :
+Réunions d'alignement, médiation, célébration des jalons.
+Canaux :
+Chat temps réel (Teams/Slack), appels téléphoniques, présentations exec.
+Goulot :
+Attentes désalignées, perte de confiance.
+04 Diagnostic & Résolution
+Les 3 fléaux de la communication et leur antidote
+Diagnostic Système : Les 3 Fléaux de la Communication
+01
+Bug : Désynchronisation Opérationnelle
+Symptômes : Duplication du travail, efforts isolés en silos, incompatibilités découvertes en fin de cycle.
+Impact : Techniques incompatibles assemblées trop tard = retravaux massifs.
+02
+Bug : Ambiguïté des Spécifications
+Symptômes : Interprétations divergentes, barrières linguistiques ou disciplinaires.
+Impact : Taux de retravail critique, qualité dégradée, livraison hors délai.
+03
+Bug : Latence de Routage (Retards)
+Symptômes : Décisions basées sur des données obsolètes, informations ne parvenant pas aux bons acteurs.
+Impact : Effet domino sur les dépendances critiques, explosion des coûts.
+Console de Résolution (Troubleshooting Dashboard)
+Problème Identifié Cause Racine Protocole Correctif
+Désynchronisation
+Manque de rythme et de visibilité croisée. Implémenter des Stand-ups quotidiens (15 min) et 
+centraliser sur MS Project/Jira.
+Ambiguïté des Specs
+Évolution non documentée des exigences. Imposer une Requirements Traceability Matrix 
+(RTM) et un glossaire partagé.
+Latence de Routage
+Goulets d'étranglement décisionnels. Définir des SLA internes et configurer des alertes 
+automatisées.
+05 Outils & Protocoles de Routage
+Tool Stack Matrix, RACI et canaux de communication
+L'Arsenal Technologique : Tool Stack Matrix
+MS Project, Primavera
+Plannings de référence, allocation de ressources et macro-
+gestion stratégique.
+Macro-gestion / Asynchrone
+Confluence, Notion, Wikis
+Spécifications, ADR, leçons apprises et base de connaissances.
+Micro-tâches / Asynchrone
+Slack, Teams, Jira
+Alertes critiques, suivi de tickets, stand-ups et coordination 
+opérationnelle.
+Micro-tâches / Temps Réel
+Email Formel + Rapports PDF
+Rapports d'avancement clients, cahiers des charges, protocoles 
+QA.
+Macro-gestion / Temps Réel
+← Temps Réel
+Asynchrone →
+Critères : Scalabilité
+Intégration • Sécurité • Adoption
+Protocole de Routage Intégré : Matrice Canaux × RACI
+Déclencheur RACI Canal SLA
+Alerte Technique Critique Responsable : Ingénieur
+Accountable : Architecte Système Chat Temps Réel (Teams) Immédiat < 1h
+Rapport d'Avancement Responsable : Chef de Projet
+Informé : Direction Réunion + Email formel Hebdomadaire
+Mise à jour de Spécification Consulté : Experts Techniques
+Informé : Toute l'équipe Dépôt documentaire (Confluence) À la demande (< 48h)
+R = Responsable  |  A = Accountable  |  C = Consulté  |  I = Informé  •  Chaque message doit trouver le bon canal au bon moment.
+06 Méthodologie en 4 Phases
+Ingénierie des flux d'information : Identifier → Analyser → Cartographier → Mesurer
+Ingénierie des Flux : La Méthodologie en 4 Phases
+1 IDENTIFIER
+Cartographier les acteurs
+Classifier (Interne/Externe)
+Évaluer Pouvoir/Intérêt
+2 ANALYSER
+Déterminer la profondeur 
+requise
+Évaluer la fréquence
+Définir le format privilégié
+3 CARTOGRAPHIER
+Tracer les flux d'information
+Identifier les goulots
+Documenter les dépendances
+4 MESURER
+Établir les métriques de succès
+Configurer les boucles de 
+feedback
+Évaluer la satisfaction
+Cette méthodologie est cyclique : après la phase Mesurer, on retourne à Identifier pour adapter le plan de communication.
+Thermodynamique de l'Engagement : Le Cycle de Vie du 
+Projet
+Initialisation
+Action :
+Identifier, analyser (Matrice) et inviter 
+les Acteurs Clés au lancement.
+Planification
+Action :
+Définir les exigences et figer le Plan de 
+Communication.
+Exécution
+Action :
+Exécuter le plan, lever les résistances 
+et impliquer les acteurs neutres.
+Contrôle
+Action :
+Gérer les demandes de changement et 
+les analyses d'impact.
+07 Engagement des Parties Prenantes
+Guide stratégique pour analyser, cartographier et diriger l'influence
+Phases 1 & 2 : Identifier, Analyser et Planifier la 
+Communication
+Phase 1 : Identifier et Analyser Précocement
+L'Identification
+Qui décide du budget ? Qui est affecté ? Qui influence le succès ou 
+l'échec ?
+L'Analyse
+Dresser la Matrice Pouvoir/Intérêt et créer le Registre des parties 
+prenantes.
+L'Action Clé
+Inviter impérativement les parties prenantes (Groupe A) à la réunion de 
+lancement (Kick-off).
+Phase 2 : Aligner les Exigences et Planifier
+Définition du Périmètre
+Recueillir les besoins exprimés par toutes les parties pour détailler les 
+exigences exactes.
+Le Plan de Communication
+Définir formellement : quoi transmettre, qui le transmet, et à quelle 
+fréquence.
+Anticipation
+Impliquer les acteurs dès cette phase pour lever le plus tôt possible les 
+résistances au changement.
+Phases 3 & 4 : Déployer le Leadership et Contrôler
+Phase 3 : Déployer le Leadership et Gérer l'Engagement
+Mise en Œuvre
+Déploiement actif du plan de communication établi à la phase 
+précédente.
+Résolution Proactive
+Identifier et résoudre les problèmes immédiatement pour préserver la 
+satisfaction (crucial pour le Groupe B).
+Persuasion
+Utiliser le leadership pour convaincre les parties prenantes neutres et 
+obtenir leur soutien actif.
+Phase 4 : Contrôler, Ajuster et Écouter
+Évaluation Continue
+Contrôler les résultats de la stratégie d'engagement et ajuster les actions 
+en cas de besoin.
+Compétences Clés
+Le chef de projet doit s'appuyer sur son sens de l'écoute active et ses 
+capacités de réseautage.
+Transition
+Maintenir l'engagement tout en se préparant à gérer les demandes de 
+changement inévitables.
+Maîtriser l'Imprévisible : Le Workflow de Gestion des 
+Changements
+1
+Analyse des Impacts
+Étudier systématiquement l'impact 
+sur 4 piliers : Budget, Délais, 
+Ressources, Risques liés.
+2
+Approbation ou Refus
+Présenter les bénéfices et 
+implications au comité pour une 
+décision éclairée.
+3
+Implémentation
+Exécuter le changement approuvé et 
+mettre à jour le Registre des parties 
+prenantes.
+4
+Revue et Reporting
+Effectuer une revue post-
+implémentation et documenter les 
+leçons apprises.
+Règle d'or : Assurer une communication transparente AVANT, PENDANT et APRÈS chaque changement avec toutes les parties prenantes.
+08 KPIs & Synthèse Finale
+Télémétrie, écosystème intégré et recommandations exécutives
+Télémétrie : Les Capteurs de Performance (KPIs)
+< 24h
+Vélocité du Flux
+Temps de réponse moyen pour les requêtes 
+standards de communication.
+< 3%
+Qualité de Transmission
+Taux de retravail dû à de mauvaises 
+communications ou specs ambiguës.
+> 95%
+Taux de Complétion
+Livrables documentés et validés dans les délais 
+convenus.
+4.5/5
+Stabilité du Système
+Score de satisfaction moyen des acteurs clés 
+(enquête trimestrielle).
+« Ce qui ne se mesure pas ne s'optimise pas. »  — Principe fondamental de l'ingénierie de la communication
+SYNTHÈSE : L'Écosystème Intégré de Communication
+Le Chef de Projet
+(Contrôleur Central)
+Direction & Sponsors
+(Pouvoir & Décision)
+Synthèses ↑
+Équipe Technique
+(Vélocité & Itération) Outils Agiles (Jira)
+Clients & Externe
+(Attentes & Traçabilité)Rapports formels
+Feedback & KPIs
+La communication en ingénierie est un écosystème en boucle fermée. L'information est filtrée, traduite et routée via des outi ls spécifiques, sous la surveillance 
+d'indicateurs de performance en temps réel.
+Recommandations Exécutives (Mise en Production)
+Pour le Chef de Projet (Le Contrôleur)
+Allouer 10 à 15% du temps de planification à l'ingénierie des 
+communications.
+Figer le Registre des Parties Prenantes dès la réunion de lancement 
+(Kick-off).
+Mettre en place un processus formel d'analyse d'impact pour chaque 
+demande de changement.
+Utiliser la Matrice RACI pour every flux d'information critique.
+Mesurer les 4 KPIs régulièrement et ajuster la stratégie de 
+communication.
+Pour l'Organisation (L'Infrastructure)
+Standardiser les Templates et les ADR (Architecture Decision Records) 
+à l'échelle de l'org.
+Consolider la Tool Stack — éviter la fragmentation des outils de 
+communication.
+Former les équipes techniques à la médiation et à l'intelligence 
+émotionnelle.
+Établir des SLA internes pour chaque type de requête 
+communicationnelle.
+Créer un glossaire technique partagé pour éliminer l'ambiguïté 
+terminologique.
+C o n c l u s i o n
+La communication transcende
+le simple échange de données :
+elle forge la culture de collaboration
+et sécurise les projets les plus ambitieux.
+Amrani Ismail • Lamzouri Ishak • Anwar Ezzirani • Riyane Lotfi Abdelkader
+EMSI — École Marocaine des Sciences de l'Ingénieur
